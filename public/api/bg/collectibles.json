@@ -11526,6 +11526,196 @@
   }
  },
  {
+  "id": "collectible-5410",
+  "name": "Singapore 2026 зрителски пропуск",
+  "description": "<b><font color='#F2A93E'>Singapore 2026 Viewer Pass</font></b>\\n \\nТова е запечатан зрителски пропуск за значителния CS2 шампионат PGL Singapore 2026. Щом бъде разпечатан, ще Ви предостави Singapore 2026 монета, проследяваща Вашия напредък през цялото събитие, пълен достъп до Singapore 2026 предизвикателството „Pick'Em“, икони в Steam.tv чата, монетни предизвикателства и неограничени възможности за отборни графити в играта, докато събитието трае.\\n\\nПодобрявайте своята Singapore 2026 монета. Сторете това, като завършвате монетни предизвикателства. Печелите 300 Singapore 2026 жетонa всеки път, когато подобрявате своята монета.\\n\\n50% от приходите при продажбата на този пропуск подкрепят участващите играчи и организации.",
+  "def_index": "5410",
+  "rarity": {
+   "id": "rarity_common",
+   "name": "Базов клас",
+   "color": "#b0c3d9"
+  },
+  "type": "Tournament Pass",
+  "genuine": false,
+  "market_hash_name": "Singapore 2026 Viewer Pass",
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yemie61F05Ijm7wu3E0u-jZ_u-iNL4OCrOvQ_ds-DD3SDj7t14LYwGijkkx4h4mTQyImsJHvFaAMpCsZ0Ru8OsUXsktbnN-y35FPAy9USi_1y8OE",
+  "original": {
+   "item_name": "#CSGO_TournamentPass_singapore2026",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_pass"
+  }
+ },
+ {
+  "id": "collectible-5411",
+  "name": "Singapore 2026 зрителски пропуск + 900 жетона",
+  "description": "<b><font color='#F2A93E'>Singapore 2026 Viewer Pass + 900 Tokens</font></b>\\n \\nТова е запечатан зрителски пропуск за значителния CS2 шампионат PGL Singapore 2026. Щом бъде разпечатан, ще Ви предостави Singapore 2026 монета, проследяваща Вашия напредък през цялото събитие, пълен достъп до Singapore 2026 предизвикателството „Pick'Em“, икони в Steam.tv чата, монетни предизвикателства и неограничени възможности за отборни графити в играта, докато събитието трае.\\n\\nПодобрявайте своята Singapore 2026. Сторете това, като завършвате монетните предизвикателства. Печелите 300 Singapore 2026 жетонa всеки път, когато подобрявате своята монета.\\n\\nТози зрителски пропуск активира предварително Singapore 2026 монетата Ви с 900 Singapore 2026 жетона.\\n\\n50% от приходите при продажбата на този пропуск подкрепят участващите играчи и организации.",
+  "def_index": "5411",
+  "rarity": {
+   "id": "rarity_common",
+   "name": "Базов клас",
+   "color": "#b0c3d9"
+  },
+  "type": "Tournament Pass",
+  "genuine": false,
+  "market_hash_name": "Singapore 2026 Viewer Pass + 900 Tokens",
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yemie61F05Ijm7wu3E0u-jZ_u-iNL4OCrOvQ_ds-DD3SD_v53s-onFyviwklytjzVzIn9JX6ebgIiA5EhFuYK5xexxIWxMujqtAHbiNpMxDK-0H2pmD9wYQ",
+  "original": {
+   "item_name": "#CSGO_TournamentPass_singapore2026_pack",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_pass_pack"
+  }
+ },
+ {
+  "id": "collectible-5412",
+  "name": "Singapore 2026 монета",
+  "description": "<b><font color='#F2A93E'>Singapore 2026 Coin</font></b>\\n \\nТова е възпоменателна монета от значителния CS2 шампионат PGL Singapore 2026, която проследява напредъка Ви през цялото събитие, предоставяйки пълен достъп до Singapore 2026 предизвикателството „Pick'Em“, икони в Steam.tv чата, монетни предизвикателства и неограничени възможности за отборни графити в играта, докато събитието трае.\\n\\nПодобрявайте своята Singapore 2026 монета. Сторете това, като завършвате монетни предизвикателства. Печелите 300 Singapore 2026 жетонa всеки път, когато подобрявате своята монета.",
+  "def_index": "5412",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Необикновен тип",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yemie61F05Ijm7wu3E0u-jZ_u-iNL4OCrOvQ_ds-QAW6e_uxkv-9zSmfhzU1w5myByNeqIHiVawUpX5N3TeICsRnul9bkP-2ztgGK2I9Hmyn5kGoXuRFtCOSd",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_bronze"
+  }
+ },
+ {
+  "id": "collectible-5413",
+  "name": "Singapore 2026 сребърна монета",
+  "description": "<b><font color='#F2A93E'>Singapore 2026 Coin</font></b>\\n \\nТова е възпоменателна монета от значителния CS2 шампионат PGL Singapore 2026, която проследява напредъка Ви през цялото събитие, предоставяйки пълен достъп до Singapore 2026 предизвикателството „Pick'Em“, икони в Steam.tv чата, монетни предизвикателства и неограничени възможности за отборни графити в играта, докато събитието трае.\\n\\nПодобрявайте своята Singapore 2026 монета. Сторете това, като завършвате монетни предизвикателства. Печелите 300 Singapore 2026 жетонa всеки път, когато подобрявате своята монета.",
+  "def_index": "5413",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Необикновен тип",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/tournaments/singapore2026/singapore2026_coin_silver_png.png",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026_Silver",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_silver"
+  }
+ },
+ {
+  "id": "collectible-5414",
+  "name": "Singapore 2026 златна монета",
+  "description": "<b><font color='#F2A93E'>Singapore 2026 Coin</font></b>\\n \\nТова е възпоменателна монета от значителния CS2 шампионат PGL Singapore 2026, която проследява напредъка Ви през цялото събитие, предоставяйки пълен достъп до Singapore 2026 предизвикателството „Pick'Em“, икони в Steam.tv чата, монетни предизвикателства и неограничени възможности за отборни графити в играта, докато събитието трае.\\n\\nПодобрявайте своята Singapore 2026 монета. Сторете това, като завършвате монетни предизвикателства. Печелите 300 Singapore 2026 жетонa всеки път, когато подобрявате своята монета.",
+  "def_index": "5414",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Необикновен тип",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/tournaments/singapore2026/singapore2026_coin_gold_png.png",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026_Gold",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_gold"
+  }
+ },
+ {
+  "id": "collectible-5415",
+  "name": "Singapore 2026 диамантена монета",
+  "description": "<b><font color='#F2A93E'>Singapore 2026 Coin</font></b>\\n \\nТова е възпоменателна монета от значителния CS2 шампионат PGL Singapore 2026, която проследява напредъка Ви през цялото събитие, предоставяйки пълен достъп до Singapore 2026 предизвикателството „Pick'Em“, икони в Steam.tv чата, монетни предизвикателства и неограничени възможности за отборни графити в играта, докато събитието трае.\\n\\nПодобрявайте своята Singapore 2026 монета. Сторете това, като завършвате монетни предизвикателства. Печелите 300 Singapore 2026 жетонa всеки път, когато подобрявате своята монета.",
+  "def_index": "5415",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Необикновен тип",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/tournaments/singapore2026/singapore2026_coin_crystal_png.png",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026_Crystal",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_crystal"
+  }
+ },
+ {
+  "id": "collectible-5419",
+  "name": "Шампион от PGL Singapore 2026",
+  "description": "<b><font color='#F2A93E'>Champion at PGL Singapore 2026</font></b>\\n \\nТози трофей беше присъден на победителя от значителния CS2 шампионат PGL Singapore 2026.",
+  "def_index": "5419",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Необикновен тип",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fh75n5vw9C1V_Lyobv0_IabEDDfDlLgis7Q7TXuylE1-tTvSmduodHjGOwElAsEiQu9crFDmxSMnd7Jc",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Champion",
+   "image_inventory": "econ/status_icons/trophy_cs2_champions"
+  }
+ },
+ {
+  "id": "collectible-5420",
+  "name": "Финалист от PGL Singapore 2026",
+  "description": "<b><font color='#F2A93E'>Finalist at PGL Singapore 2026</font></b>\\n \\nТози трофей беше присъден на финалиста от значителния CS2 шампионат PGL Singapore 2026.",
+  "def_index": "5420",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Необикновен тип",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fhv4kJfs9DFP_Lysa_w4JqGQDWaVkOp36bM4F3-1lEx1sG_XzNqtcn7DaFIhA5AiRuANrFDmxWMFZezK",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Finalist",
+   "image_inventory": "econ/status_icons/trophy_cs2_finalists"
+  }
+ },
+ {
+  "id": "collectible-5421",
+  "name": "Полуфиналист от PGL Singapore 2026",
+  "description": "<b><font color='#F2A93E'>Semifinalist at PGL Singapore 2026</font></b>\\n \\nТози трофей беше присъден на полуфиналиста от значителния CS2 шампионат PGL Singapore 2026.",
+  "def_index": "5421",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Необикновен тип",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fhv4kJfs9DFP_Lysa_w4JqGQDWaVkOp36bM4F3-1lEx1sG_XzNqtcn7DaFIhA5AiRuANrFDmxWMFZezK",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Semifinalist",
+   "image_inventory": "econ/status_icons/trophy_cs2_finalists"
+  }
+ },
+ {
+  "id": "collectible-5422",
+  "name": "Четвъртфиналист от PGL Singapore 2026",
+  "description": "<b><font color='#F2A93E'>Quarterfinalist at PGL Singapore 2026</font></b>\\n \\nТози трофей беше присъден на четвъртфиналиста от значителния CS2 шампионат PGL Singapore 2026.",
+  "def_index": "5422",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Необикновен тип",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fhv4kJfs9DFP_Lysa_w4JqGQDWaVkOp36bM4F3-1lEx1sG_XzNqtcn7DaFIhA5AiRuANrFDmxWMFZezK",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Quarterfinalist",
+   "image_inventory": "econ/status_icons/trophy_cs2_finalists"
+  }
+ },
+ {
   "id": "collectible-6001",
   "name": "Автентичен Значка за Dust II",
   "description": "<b><font color='#F2A93E'>Dust II Pin</font></b>\\n \\nТова е колекционерска значка от „Серия 1“. Тя може да бъде изложена в профила Ви.",

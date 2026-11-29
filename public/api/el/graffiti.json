@@ -48802,5 +48802,632 @@
    "name": "cologne2026_team_iem_graffiti",
    "image_inventory": "econ/stickers/cologne2026/iem_graffiti"
   }
+ },
+ {
+  "id": "graffiti-11946",
+  "name": "Σφραγισμένο γκράφιτι | MOUZ | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11946",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/mouz_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_mouz_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/mouz_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11947",
+  "name": "Σφραγισμένο γκράφιτι | Vitality | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11947",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/vita_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_vita_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/vita_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11948",
+  "name": "Σφραγισμένο γκράφιτι | FURIA | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11948",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/furi_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_furi_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/furi_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11949",
+  "name": "Σφραγισμένο γκράφιτι | Aurora | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11949",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/aura_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_aura_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/aura_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11950",
+  "name": "Σφραγισμένο γκράφιτι | Team Spirit | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11950",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/spir_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_spir_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/spir_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11951",
+  "name": "Σφραγισμένο γκράφιτι | BB Team | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11951",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/bbt_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_bbt_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/bbt_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11952",
+  "name": "Σφραγισμένο γκράφιτι | Falcons | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11952",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/fal_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_fal_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/fal_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11953",
+  "name": "Σφραγισμένο γκράφιτι | FUT | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11953",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/fut_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_fut_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/fut_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11954",
+  "name": "Σφραγισμένο γκράφιτι | Legacy | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11954",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/lgcy_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_lgcy_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/lgcy_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11955",
+  "name": "Σφραγισμένο γκράφιτι | Nemiga | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11955",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/nemi_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_nemi_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/nemi_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11956",
+  "name": "Σφραγισμένο γκράφιτι | G2 Esports | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11956",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/g2_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_g2_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/g2_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11957",
+  "name": "Σφραγισμένο γκράφιτι | The One | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11957",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/one_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_one_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/one_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11958",
+  "name": "Σφραγισμένο γκράφιτι | Natus Vincere | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11958",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/navi_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_navi_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/navi_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11959",
+  "name": "Σφραγισμένο γκράφιτι | Astralis | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11959",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/astr_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_astr_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/astr_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11960",
+  "name": "Σφραγισμένο γκράφιτι | Ninjas in Pyjamas | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11960",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/nip_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_nip_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/nip_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11961",
+  "name": "Σφραγισμένο γκράφιτι | The MongolZ | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11961",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/mngz_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_mngz_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/mngz_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11962",
+  "name": "Σφραγισμένο γκράφιτι | PVISION | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11962",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/pvis_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_pvis_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/pvis_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11963",
+  "name": "Σφραγισμένο γκράφιτι | HEROIC | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11963",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/hero_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_hero_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/hero_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11964",
+  "name": "Σφραγισμένο γκράφιτι | MIBR | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11964",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/mibr_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_mibr_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/mibr_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11965",
+  "name": "Σφραγισμένο γκράφιτι | FaZe Clan | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11965",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/faze_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_faze_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/faze_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11966",
+  "name": "Σφραγισμένο γκράφιτι | Team Liquid | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11966",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/liq_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_liq_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/liq_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11967",
+  "name": "Σφραγισμένο γκράφιτι | Eternal Fire | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11967",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/eter_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_eter_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/eter_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11968",
+  "name": "Σφραγισμένο γκράφιτι | 100 Thieves | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11968",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/thv_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_thv_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/thv_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11969",
+  "name": "Σφραγισμένο γκράφιτι | 9z Team | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11969",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/nine_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_nine_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/nine_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11970",
+  "name": "Σφραγισμένο γκράφιτι | M80 | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11970",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/m80_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_m80_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/m80_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11971",
+  "name": "Σφραγισμένο γκράφιτι | DENDELE | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11971",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/dend_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_dend_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/dend_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11972",
+  "name": "Σφραγισμένο γκράφιτι | Imperial Esports | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11972",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/imp_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_imp_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/imp_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11973",
+  "name": "Σφραγισμένο γκράφιτι | Wildcard | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11973",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/wcrd_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_wcrd_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/wcrd_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11974",
+  "name": "Σφραγισμένο γκράφιτι | GOSH | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11974",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/gosh_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_gosh_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/gosh_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11975",
+  "name": "Σφραγισμένο γκράφιτι | Flyquest | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11975",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/fq_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_fq_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/fq_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11976",
+  "name": "Σφραγισμένο γκράφιτι | Chinggis Warriors | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11976",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/chin_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_chin_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/chin_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11977",
+  "name": "Σφραγισμένο γκράφιτι | Lynn Vision | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11977",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/lynn_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_lynn_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/lynn_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11978",
+  "name": "Σφραγισμένο γκράφιτι | PGL | Σιγκαπούρη 2026",
+  "description": "Πρόκειται για ένα σφραγισμένο κιβώτιο ενός σχεδίου γκράφιτι. Μόλις αυτό το σχέδιο γκράφιτι αποσφραγιστεί, θα σας παρέχει αρκετές χρήσεις για να εφαρμόσετε το σχέδιο <b>50</b> φορές στον εντός παιχνιδιού κόσμο.",
+  "def_index": "11978",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "High Grade",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/pgl_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_pgl_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/pgl_graffiti"
+  }
  }
 ]

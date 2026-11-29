@@ -11526,6 +11526,196 @@
   }
  },
  {
+  "id": "collectible-5410",
+  "name": "Πάσο Θεατή – Σιγκαπούρη 2026",
+  "description": "Αυτό είναι ένα σφραγισμένο Πάσο Θεατή για το Πρωτάθλημα Major PGL Σιγκαπούρη 2026 του CS2. Όταν το Πάσο αποσφραγιστεί, θα λάβετε τα εξής: Το Νόμισμα Σιγκαπούρη 2026 που καταγράφει την πρόοδό σας καθ' όλη τη διάρκεια του συμβάντος, πλήρη πρόσβαση στην Πρόκληση Pick'Em Σιγκαπούρη 2026, εμβλήματα συνομιλίας Steam.tv, Προκλήσεις Νομίσματος και απεριόριστες ευκαιρίες για γκράφιτι εντός παιχνιδιού για όσο διαρκεί το συμβάν.\\n\\nΑναβαθμίστε το Νόμισμα Σιγκαπούρη 2026 ολοκληρώνοντας Προκλήσεις Νομίσματος. Κερδίστε 300 Μάρκες Σιγκαπούρη 2026 κάθε φορά που αναβαθμίζετε το Νόμισμά σας.\\n\\nΤο 50% των εσόδων από την πώληση αυτού του Πάσου υποστηρίζει τους συμμετέχοντες παίκτες και οργανισμούς.",
+  "def_index": "5410",
+  "rarity": {
+   "id": "rarity_common",
+   "name": "Base Grade",
+   "color": "#b0c3d9"
+  },
+  "type": "Tournament Pass",
+  "genuine": false,
+  "market_hash_name": "Singapore 2026 Viewer Pass",
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yemie61F05Ijm7wu3E0u-jZ_u-iNL4OCrOvQ_ds-DD3SDj7t14LYwGijkkx4h4mTQyImsJHvFaAMpCsZ0Ru8OsUXsktbnN-y35FPAy9USi_1y8OE",
+  "original": {
+   "item_name": "#CSGO_TournamentPass_singapore2026",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_pass"
+  }
+ },
+ {
+  "id": "collectible-5411",
+  "name": "Πάσο Θεατή Σιγκαπούρη 2026 + 900 Μάρκες",
+  "description": "Αυτό είναι ένα σφραγισμένο Πάσο Θεατή για το Πρωτάθλημα Major PGL Σιγκαπούρη 2026 του CS2. Όταν το Πάσο αποσφραγιστεί, θα λάβετε τα εξής: Το Νόμισμα Σιγκαπούρη 2026 που καταγράφει την πρόοδό σας καθ' όλη τη διάρκεια του συμβάντος, πλήρη πρόσβαση στην Πρόκληση Pick'Em Σιγκαπούρη 2026, εμβλήματα συνομιλίας Steam.tv, Προκλήσεις Νομίσματος και απεριόριστες ευκαιρίες για γκράφιτι εντός παιχνιδιού για όσο διαρκεί το συμβάν.\\n\\nΘα αναβαθμίζετε το Νόμισμα Σιγκαπούρη 2026 ολοκληρώνοντας Προκλήσεις Νομίσματος. Κερδίστε 300 Μάρκες Σιγκαπούρη 2026 κάθε φορά που αναβαθμίζετε το Νόμισμά σας.\\n\\nΑυτό το Πάσο Θεατή θα ενεργοποιήσει εκ των προτέρων το Νόμισμα Σιγκαπούρη 2026 σας με 900 Μάρκες Σιγκαπούρη 2026.\\n\\nΤο 50% των εσόδων από την πώληση αυτού του Πάσου υποστηρίζει τους συμμετέχοντες παίκτες και οργανισμούς.",
+  "def_index": "5411",
+  "rarity": {
+   "id": "rarity_common",
+   "name": "Base Grade",
+   "color": "#b0c3d9"
+  },
+  "type": "Tournament Pass",
+  "genuine": false,
+  "market_hash_name": "Singapore 2026 Viewer Pass + 900 Tokens",
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yemie61F05Ijm7wu3E0u-jZ_u-iNL4OCrOvQ_ds-DD3SD_v53s-onFyviwklytjzVzIn9JX6ebgIiA5EhFuYK5xexxIWxMujqtAHbiNpMxDK-0H2pmD9wYQ",
+  "original": {
+   "item_name": "#CSGO_TournamentPass_singapore2026_pack",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_pass_pack"
+  }
+ },
+ {
+  "id": "collectible-5412",
+  "name": "Νόμισμα Σιγκαπούρη 2026",
+  "description": "Αυτό είναι το αναμνηστικό Νόμισμα για το Πρωτάθλημα Major PGL Σιγκαπούρη 2026 του CS2 που καταγράφει την πρόοδό σας καθ' όλη τη διάρκεια του συμβάντος, παρέχει πλήρη πρόσβαση στην πρόκληση Pick'Em Σιγκαπούρη 2026, εμβλήματα συνομιλίας Steam.tv, προκλήσεις νομίσματος και απεριόριστες ευκαιρίες για γκράφιτι εντός παιχνιδιού για όσο διαρκεί το συμβάν.\\n\\nΑναβαθμίστε το Νόμισμα Σιγκαπούρη 2026 ολοκληρώνοντας προκλήσεις. Κερδίστε 300 Μάρκες Σουβενίρ Σιγκαπούρη 2026 κάθε φορά που αναβαθμίζετε το νόμισμά σας.",
+  "def_index": "5412",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yemie61F05Ijm7wu3E0u-jZ_u-iNL4OCrOvQ_ds-QAW6e_uxkv-9zSmfhzU1w5myByNeqIHiVawUpX5N3TeICsRnul9bkP-2ztgGK2I9Hmyn5kGoXuRFtCOSd",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_bronze"
+  }
+ },
+ {
+  "id": "collectible-5413",
+  "name": "Ασημένιο Νόμισμα – Σιγκαπούρη 2026",
+  "description": "Αυτό είναι το αναμνηστικό Νόμισμα για το Πρωτάθλημα Major PGL Σιγκαπούρη 2026 του CS2 που καταγράφει την πρόοδό σας καθ' όλη τη διάρκεια του συμβάντος, παρέχει πλήρη πρόσβαση στην πρόκληση Pick'Em Σιγκαπούρη 2026, εμβλήματα συνομιλίας Steam.tv, προκλήσεις νομίσματος και απεριόριστες ευκαιρίες για γκράφιτι εντός παιχνιδιού για όσο διαρκεί το συμβάν.\\n\\nΑναβαθμίστε το Νόμισμα Σιγκαπούρη 2026 ολοκληρώνοντας προκλήσεις. Κερδίστε 300 Μάρκες Σουβενίρ Σιγκαπούρη 2026 κάθε φορά που αναβαθμίζετε το νόμισμά σας.",
+  "def_index": "5413",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/tournaments/singapore2026/singapore2026_coin_silver_png.png",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026_Silver",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_silver"
+  }
+ },
+ {
+  "id": "collectible-5414",
+  "name": "Χρυσό Νόμισμα – Σιγκαπούρη 2026",
+  "description": "Αυτό είναι το αναμνηστικό Νόμισμα για το Πρωτάθλημα Major PGL Σιγκαπούρη 2026 του CS2 που καταγράφει την πρόοδό σας καθ' όλη τη διάρκεια του συμβάντος, παρέχει πλήρη πρόσβαση στην πρόκληση Pick'Em Σιγκαπούρη 2026, εμβλήματα συνομιλίας Steam.tv, προκλήσεις νομίσματος και απεριόριστες ευκαιρίες για γκράφιτι εντός παιχνιδιού για όσο διαρκεί το συμβάν.\\n\\nΑναβαθμίστε το Νόμισμα Σιγκαπούρη 2026 ολοκληρώνοντας προκλήσεις. Κερδίστε 300 Μάρκες Σουβενίρ Σιγκαπούρη 2026 κάθε φορά που αναβαθμίζετε το νόμισμά σας.",
+  "def_index": "5414",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/tournaments/singapore2026/singapore2026_coin_gold_png.png",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026_Gold",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_gold"
+  }
+ },
+ {
+  "id": "collectible-5415",
+  "name": "Διαμαντένιο Νόμισμα – Σιγκαπούρη 2026",
+  "description": "Αυτό είναι το αναμνηστικό Νόμισμα για το Πρωτάθλημα Major PGL Σιγκαπούρη 2026 του CS2 που καταγράφει την πρόοδό σας καθ' όλη τη διάρκεια του συμβάντος, παρέχει πλήρη πρόσβαση στην πρόκληση Pick'Em Σιγκαπούρη 2026, εμβλήματα συνομιλίας Steam.tv, προκλήσεις νομίσματος και απεριόριστες ευκαιρίες για γκράφιτι εντός παιχνιδιού για όσο διαρκεί το συμβάν.\\n\\nΑναβαθμίστε το Νόμισμα Σιγκαπούρη 2026 ολοκληρώνοντας προκλήσεις. Κερδίστε 300 Μάρκες Σουβενίρ Σιγκαπούρη 2026 κάθε φορά που αναβαθμίζετε το νόμισμά σας.",
+  "def_index": "5415",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/tournaments/singapore2026/singapore2026_coin_crystal_png.png",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026_Crystal",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_crystal"
+  }
+ },
+ {
+  "id": "collectible-5419",
+  "name": "Πρωταθλητής στο PGL Σιγκαπούρη 2026",
+  "description": "Αυτό το τρόπαιο πρωταθλήματος απονεμήθηκε στον Πρωταθλητή του Πρωταθλήματος Major PGL Σιγκαπούρη 2026 του CS2.",
+  "def_index": "5419",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fh75n5vw9C1V_Lyobv0_IabEDDfDlLgis7Q7TXuylE1-tTvSmduodHjGOwElAsEiQu9crFDmxSMnd7Jc",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Champion",
+   "image_inventory": "econ/status_icons/trophy_cs2_champions"
+  }
+ },
+ {
+  "id": "collectible-5420",
+  "name": "Φιναλίστ στο PGL Σιγκαπούρη 2026",
+  "description": "Αυτό το τρόπαιο πρωταθλήματος απονεμήθηκε στον Φιναλίστ του Πρωταθλήματος Major PGL Σιγκαπούρη 2026 του CS2.",
+  "def_index": "5420",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fhv4kJfs9DFP_Lysa_w4JqGQDWaVkOp36bM4F3-1lEx1sG_XzNqtcn7DaFIhA5AiRuANrFDmxWMFZezK",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Finalist",
+   "image_inventory": "econ/status_icons/trophy_cs2_finalists"
+  }
+ },
+ {
+  "id": "collectible-5421",
+  "name": "Ημιφιναλίστ στο PGL Σιγκαπούρη 2026",
+  "description": "Αυτό το τρόπαιο πρωταθλήματος απονεμήθηκε στον Ημιφιναλίστ του Πρωταθλήματος Major PGL Σιγκαπούρη 2026 του CS2.",
+  "def_index": "5421",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fhv4kJfs9DFP_Lysa_w4JqGQDWaVkOp36bM4F3-1lEx1sG_XzNqtcn7DaFIhA5AiRuANrFDmxWMFZezK",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Semifinalist",
+   "image_inventory": "econ/status_icons/trophy_cs2_finalists"
+  }
+ },
+ {
+  "id": "collectible-5422",
+  "name": "Προημιφιναλίστ στο PGL Σιγκαπούρη 2026",
+  "description": "Αυτό το τρόπαιο πρωταθλήματος απονεμήθηκε στον Προημιφιναλίστ του Πρωταθλήματος Major PGL Σιγκαπούρη 2026 του CS2.",
+  "def_index": "5422",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fhv4kJfs9DFP_Lysa_w4JqGQDWaVkOp36bM4F3-1lEx1sG_XzNqtcn7DaFIhA5AiRuANrFDmxWMFZezK",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Quarterfinalist",
+   "image_inventory": "econ/status_icons/trophy_cs2_finalists"
+  }
+ },
+ {
   "id": "collectible-6001",
   "name": "Genuine Καρφίτσα Dust II",
   "description": "Αυτή είναι μια συλλεκτική καρφίτσα σειράς 1. Μπορεί να προβληθεί στο προφίλ σας.",

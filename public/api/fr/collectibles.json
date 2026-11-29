@@ -11526,6 +11526,196 @@
   }
  },
  {
+  "id": "collectible-5410",
+  "name": "passe du public de Singapour 2026",
+  "description": "Ce passe du public du tournoi majeur de Singapour 2026 (organisé par PGL) est scellé. Une fois descellé, ce passe vous donne un insigne de Singapour 2026 qui suit votre progression au cours de l'évènement, un accès complet au challenge Prono'Stick de Singapour 2026, un badge sur Steam.tv, des défis pour faire progresser votre insigne et un nombre illimité de graffitis d'équipes utilisables tout au long de l'évènement.\\n\\nAméliorez votre insigne de Singapour 2026 en accomplissant des défis. Obtenez 300 jetons de Singapour 2026 chaque fois que le niveau de votre insigne augmente.\\n\\nLa moitié des recettes issues de la vente de ce passe est directement reversée aux organisations et aux joueurs participants pour les soutenir.",
+  "def_index": "5410",
+  "rarity": {
+   "id": "rarity_common",
+   "name": "Qualité de base",
+   "color": "#b0c3d9"
+  },
+  "type": "Tournament Pass",
+  "genuine": false,
+  "market_hash_name": "Singapore 2026 Viewer Pass",
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yemie61F05Ijm7wu3E0u-jZ_u-iNL4OCrOvQ_ds-DD3SDj7t14LYwGijkkx4h4mTQyImsJHvFaAMpCsZ0Ru8OsUXsktbnN-y35FPAy9USi_1y8OE",
+  "original": {
+   "item_name": "#CSGO_TournamentPass_singapore2026",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_pass"
+  }
+ },
+ {
+  "id": "collectible-5411",
+  "name": "Passe du public de Singapour 2026 + 900 jetons",
+  "description": "Ce passe du public du tournoi majeur CS2 de Singapour 2026 (organisé par PGL) est scellé. Une fois descellé, ce passe vous donne un insigne de Singapour 2026 qui suit votre progression au cours de l'évènement, un accès complet au challenge Prono'Stick de Singapour 2026, un badge sur Steam.tv, des défis pour faire progresser votre insigne et un nombre illimité de graffitis d'équipes utilisables tout au long de l'évènement.\\n\\nAméliorez votre insigne de Singapour 2026 en accomplissant des défis et recevez 300 jetons de Singapour 2026 chaque fois que le niveau de votre insigne augmente.\\n\\nCe passe du public vous permet de commencer avec 3 jetons souvenirs.\\n\\nLa moitié des recettes des passes du public est directement reversée aux organisations participantes pour les soutenir.",
+  "def_index": "5411",
+  "rarity": {
+   "id": "rarity_common",
+   "name": "Qualité de base",
+   "color": "#b0c3d9"
+  },
+  "type": "Tournament Pass",
+  "genuine": false,
+  "market_hash_name": "Singapore 2026 Viewer Pass + 900 Tokens",
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yemie61F05Ijm7wu3E0u-jZ_u-iNL4OCrOvQ_ds-DD3SD_v53s-onFyviwklytjzVzIn9JX6ebgIiA5EhFuYK5xexxIWxMujqtAHbiNpMxDK-0H2pmD9wYQ",
+  "original": {
+   "item_name": "#CSGO_TournamentPass_singapore2026_pack",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_pass_pack"
+  }
+ },
+ {
+  "id": "collectible-5412",
+  "name": "Insigne de Singapour 2026",
+  "description": "Il s'agit d'un insigne commémoratif du championnat CS2 de Singapour 2026 organisé par PGL, qui suit votre progression au cours de l'évènement et vous donne un accès complet au challenge Prono'Stick de Singapour 2026, des badges sur le chat de la diffusion sur Steam.tv, des défis pour faire progresser votre insigne et des graffitis d'équipe illimités pendant la durée de l'évènement.\\n\\nVous pouvez améliorer votre insigne de Singapour 2026 en accomplissant des défis. Chaque fois que le niveau de votre insigne augmentera, vous recevrez 300 jetons de Singapour 2026.",
+  "def_index": "5412",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinaire",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yemie61F05Ijm7wu3E0u-jZ_u-iNL4OCrOvQ_ds-QAW6e_uxkv-9zSmfhzU1w5myByNeqIHiVawUpX5N3TeICsRnul9bkP-2ztgGK2I9Hmyn5kGoXuRFtCOSd",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_bronze"
+  }
+ },
+ {
+  "id": "collectible-5413",
+  "name": "Insigne en argent de Singapour 2026",
+  "description": "Il s'agit d'un insigne commémoratif du championnat CS2 de Singapour 2026 organisé par PGL, qui suit votre progression au cours de l'évènement et vous donne un accès complet au challenge Prono'Stick de Singapour 2026, des badges sur le chat de la diffusion sur Steam.tv, des défis pour faire progresser votre insigne et des graffitis d'équipe illimités pendant la durée de l'évènement.\\n\\nVous pouvez améliorer votre insigne de Singapour 2026 en accomplissant des défis. Chaque fois que le niveau de votre insigne augmentera, vous recevrez 300 jetons de Singapour 2026.",
+  "def_index": "5413",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinaire",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/tournaments/singapore2026/singapore2026_coin_silver_png.png",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026_Silver",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_silver"
+  }
+ },
+ {
+  "id": "collectible-5414",
+  "name": "Insigne en or de Singapour 2026",
+  "description": "Il s'agit d'un insigne commémoratif du championnat CS2 de Singapour 2026 organisé par PGL, qui suit votre progression au cours de l'évènement et vous donne un accès complet au challenge Prono'Stick de Singapour 2026, des badges sur le chat de la diffusion sur Steam.tv, des défis pour faire progresser votre insigne et des graffitis d'équipe illimités pendant la durée de l'évènement.\\n\\nVous pouvez améliorer votre insigne de Singapour 2026 en accomplissant des défis. Chaque fois que le niveau de votre insigne augmentera, vous recevrez 300 jetons de Singapour 2026.",
+  "def_index": "5414",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinaire",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/tournaments/singapore2026/singapore2026_coin_gold_png.png",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026_Gold",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_gold"
+  }
+ },
+ {
+  "id": "collectible-5415",
+  "name": "Insigne en diamant de Singapour 2026",
+  "description": "Il s'agit d'un insigne commémoratif du championnat CS2 de Singapour 2026 organisé par PGL, qui suit votre progression au cours de l'évènement et vous donne un accès complet au challenge Prono'Stick de Singapour 2026, des badges sur le chat de la diffusion sur Steam.tv, des défis pour faire progresser votre insigne et des graffitis d'équipe illimités pendant la durée de l'évènement.\\n\\nVous pouvez améliorer votre insigne de Singapour 2026 en accomplissant des défis. Chaque fois que le niveau de votre insigne augmentera, vous recevrez 300 jetons de Singapour 2026.",
+  "def_index": "5415",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinaire",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/tournaments/singapore2026/singapore2026_coin_crystal_png.png",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026_Crystal",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_crystal"
+  }
+ },
+ {
+  "id": "collectible-5419",
+  "name": "Champion du tournoi PGL de Singapour 2026",
+  "description": "Ce trophée de championnat a été décerné à l'équipe championne du tournoi majeur CS2 Singapour 2026 organisé par PGL.",
+  "def_index": "5419",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinaire",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fh75n5vw9C1V_Lyobv0_IabEDDfDlLgis7Q7TXuylE1-tTvSmduodHjGOwElAsEiQu9crFDmxSMnd7Jc",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Champion",
+   "image_inventory": "econ/status_icons/trophy_cs2_champions"
+  }
+ },
+ {
+  "id": "collectible-5420",
+  "name": "Finaliste du tournoi PGL de Singapour 2026",
+  "description": "Ce trophée a été décerné aux équipes finalistes du tournoi majeur CS2 de Singapour 2026 organisé par PGL.",
+  "def_index": "5420",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinaire",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fhv4kJfs9DFP_Lysa_w4JqGQDWaVkOp36bM4F3-1lEx1sG_XzNqtcn7DaFIhA5AiRuANrFDmxWMFZezK",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Finalist",
+   "image_inventory": "econ/status_icons/trophy_cs2_finalists"
+  }
+ },
+ {
+  "id": "collectible-5421",
+  "name": "Demi-finaliste du tournoi PGL de Singapour 2026",
+  "description": "Ce trophée a été décerné aux équipes demi-finalistes du tournoi majeur CS2 de Singapour 2026 organisé par PGL.",
+  "def_index": "5421",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinaire",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fhv4kJfs9DFP_Lysa_w4JqGQDWaVkOp36bM4F3-1lEx1sG_XzNqtcn7DaFIhA5AiRuANrFDmxWMFZezK",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Semifinalist",
+   "image_inventory": "econ/status_icons/trophy_cs2_finalists"
+  }
+ },
+ {
+  "id": "collectible-5422",
+  "name": "Quart-de-finaliste du tournoi PGL de Singapour 2026",
+  "description": "Ce trophée a été décerné aux équipes quart-de-finalistes du tournoi majeur CS2 de Singapour 2026 organisé par PGL.",
+  "def_index": "5422",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinaire",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fhv4kJfs9DFP_Lysa_w4JqGQDWaVkOp36bM4F3-1lEx1sG_XzNqtcn7DaFIhA5AiRuANrFDmxWMFZezK",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Quarterfinalist",
+   "image_inventory": "econ/status_icons/trophy_cs2_finalists"
+  }
+ },
+ {
   "id": "collectible-6001",
   "name": "Pin's Dust II (Authentique)",
   "description": "Pin's à collectionner de la série 1. Il peut être affiché sur votre profil.",

@@ -11526,6 +11526,196 @@
   }
  },
  {
+  "id": "collectible-5410",
+  "name": "Vé xem giải Singapore 2026",
+  "description": "Đây là vé xem giải Major CS2 PGL Singapore 2026 chưa được mở. Sau khi mở, bên trong có một huy chương Singapore 2026 để theo dõi tiến trình tham dự sự kiện, truy cập không hạn chế vào thử thách Pick'Em Singapore 2026, biểu tượng chat trên Steam.tv, các thử thách để nâng hạng huy chương cùng một số lượng không giới hạn graffiti để xịt trong trận đấu trong suốt thời gian diễn ra sự kiện.\\n\\nNâng cấp huy chương Singapore 2026 của bạn bằng cách hoàn thành các nhiệm vụ về huy chương. Nhận 300 token Singapore 2026 với mỗi lần nâng cấp huy chương.\\n\\n50% doanh thu từ việc bán vé xem giải này sẽ được sử dụng để hỗ trợ các tuyển thủ và tổ chức tham dự giải này.",
+  "def_index": "5410",
+  "rarity": {
+   "id": "rarity_common",
+   "name": "Hạng cơ bản",
+   "color": "#b0c3d9"
+  },
+  "type": "Tournament Pass",
+  "genuine": false,
+  "market_hash_name": "Singapore 2026 Viewer Pass",
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yemie61F05Ijm7wu3E0u-jZ_u-iNL4OCrOvQ_ds-DD3SDj7t14LYwGijkkx4h4mTQyImsJHvFaAMpCsZ0Ru8OsUXsktbnN-y35FPAy9USi_1y8OE",
+  "original": {
+   "item_name": "#CSGO_TournamentPass_singapore2026",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_pass"
+  }
+ },
+ {
+  "id": "collectible-5411",
+  "name": "Vé xem giải Singapore 2026 + 900 token",
+  "description": "Đây là vé xem giải Major CS2 PGL Singapore 2026 chưa được mở. Sau khi mở, bên trong có một huy chương Singapore 2026 để theo dõi tiến trình tham dự sự kiện, truy cập không hạn chế vào thử thách Pick'Em Singapore 2026, biểu tượng chat trên Steam.tv, các thử thách để nâng hạng huy chương cùng một số lượng không giới hạn graffiti để xịt trong trận đấu trong suốt thời gian diễn ra sự kiện.\\n\\nNâng cấp huy chương Singapore 2026 của mình bằng cách hoàn thành các nhiệm vụ về huy chương. Nhận 300 token Singapore 2026 sau mỗi lần nâng cấp huy chương.\\n\\nVé xem giải này sẽ kích hoạt trước huy chương Singapore 2026 với 900 token Singapore 2026.\\n\\n50% doanh thu từ việc bán vé sẽ được sử dụng để hỗ trợ các tuyển thủ và tổ chức tham dự giải này.",
+  "def_index": "5411",
+  "rarity": {
+   "id": "rarity_common",
+   "name": "Hạng cơ bản",
+   "color": "#b0c3d9"
+  },
+  "type": "Tournament Pass",
+  "genuine": false,
+  "market_hash_name": "Singapore 2026 Viewer Pass + 900 Tokens",
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yemie61F05Ijm7wu3E0u-jZ_u-iNL4OCrOvQ_ds-DD3SD_v53s-onFyviwklytjzVzIn9JX6ebgIiA5EhFuYK5xexxIWxMujqtAHbiNpMxDK-0H2pmD9wYQ",
+  "original": {
+   "item_name": "#CSGO_TournamentPass_singapore2026_pack",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_pass_pack"
+  }
+ },
+ {
+  "id": "collectible-5412",
+  "name": "Huy chương Singapore 2026",
+  "description": "Đây là huy chương kỉ niệm giải Major CS2 PGL Singapore 2026, có chức năng theo dõi tiến trình của bạn trong suốt sự kiện, truy cập không hạn chế vào thử thách Pick'Em Singapore 2026, biểu tượng chat trên Steam.tv, thử thách huy chương và hình graffiti đội không giới hạn trong thời gian diễn ra sự kiện.\\n\\nBạn có thể nâng cấp huy chương Singapore 2026 bằng cách hoàn thành thử thách. Bạn có thể nhận 300 token Singapore 2026 mỗi lần nâng cấp huy chương của mình.",
+  "def_index": "5412",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Phi thường",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yemie61F05Ijm7wu3E0u-jZ_u-iNL4OCrOvQ_ds-QAW6e_uxkv-9zSmfhzU1w5myByNeqIHiVawUpX5N3TeICsRnul9bkP-2ztgGK2I9Hmyn5kGoXuRFtCOSd",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_bronze"
+  }
+ },
+ {
+  "id": "collectible-5413",
+  "name": "Huy chương bạc Singapore 2026",
+  "description": "Đây là huy chương kỉ niệm giải Major CS2 PGL Singapore 2026, có chức năng theo dõi tiến trình của bạn trong suốt sự kiện, truy cập không hạn chế vào thử thách Pick'Em Singapore 2026, biểu tượng chat trên Steam.tv, thử thách huy chương và hình graffiti đội không giới hạn trong thời gian diễn ra sự kiện.\\n\\nBạn có thể nâng cấp huy chương Singapore 2026 bằng cách hoàn thành thử thách. Bạn có thể nhận 300 token Singapore 2026 mỗi lần nâng cấp huy chương của mình.",
+  "def_index": "5413",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Phi thường",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/tournaments/singapore2026/singapore2026_coin_silver_png.png",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026_Silver",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_silver"
+  }
+ },
+ {
+  "id": "collectible-5414",
+  "name": "Huy chương vàng Singapore 2026",
+  "description": "Đây là huy chương kỉ niệm giải Major CS2 PGL Singapore 2026, có chức năng theo dõi tiến trình của bạn trong suốt sự kiện, truy cập không hạn chế vào thử thách Pick'Em Singapore 2026, biểu tượng chat trên Steam.tv, thử thách huy chương và hình graffiti đội không giới hạn trong thời gian diễn ra sự kiện.\\n\\nBạn có thể nâng cấp huy chương Singapore 2026 bằng cách hoàn thành thử thách. Bạn có thể nhận 300 token Singapore 2026 mỗi lần nâng cấp huy chương của mình.",
+  "def_index": "5414",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Phi thường",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/tournaments/singapore2026/singapore2026_coin_gold_png.png",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026_Gold",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_gold"
+  }
+ },
+ {
+  "id": "collectible-5415",
+  "name": "Huy chương kim cương Singapore 2026",
+  "description": "Đây là huy chương kỉ niệm giải Major CS2 PGL Singapore 2026, có chức năng theo dõi tiến trình của bạn trong suốt sự kiện, truy cập không hạn chế vào thử thách Pick'Em Singapore 2026, biểu tượng chat trên Steam.tv, thử thách huy chương và hình graffiti đội không giới hạn trong thời gian diễn ra sự kiện.\\n\\nBạn có thể nâng cấp huy chương Singapore 2026 bằng cách hoàn thành thử thách. Bạn có thể nhận 300 token Singapore 2026 mỗi lần nâng cấp huy chương của mình.",
+  "def_index": "5415",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Phi thường",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/tournaments/singapore2026/singapore2026_coin_crystal_png.png",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026_Crystal",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_crystal"
+  }
+ },
+ {
+  "id": "collectible-5419",
+  "name": "Nhà vô địch tại giải PGL Singapore 2026",
+  "description": "Cúp kỷ niệm giải đấu này được trao cho nhà vô địch tại giải Major CS2 PGL Singapore 2026.",
+  "def_index": "5419",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Phi thường",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fh75n5vw9C1V_Lyobv0_IabEDDfDlLgis7Q7TXuylE1-tTvSmduodHjGOwElAsEiQu9crFDmxSMnd7Jc",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Champion",
+   "image_inventory": "econ/status_icons/trophy_cs2_champions"
+  }
+ },
+ {
+  "id": "collectible-5420",
+  "name": "Á quân tại giải PGL Singapore 2026",
+  "description": "Cúp kỷ niệm giải đấu này được trao cho đội tuyển á quân tại giải Major CS2 PGL Singapore 2026.",
+  "def_index": "5420",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Phi thường",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fhv4kJfs9DFP_Lysa_w4JqGQDWaVkOp36bM4F3-1lEx1sG_XzNqtcn7DaFIhA5AiRuANrFDmxWMFZezK",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Finalist",
+   "image_inventory": "econ/status_icons/trophy_cs2_finalists"
+  }
+ },
+ {
+  "id": "collectible-5421",
+  "name": "Lọt vào vòng bán kết giải PGL Singapore 2026",
+  "description": "Cúp kỷ niệm giải đấu này được trao cho đội tuyển vào vòng bán kết tại giải Major CS2 PGL Singapore 2026.",
+  "def_index": "5421",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Phi thường",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fhv4kJfs9DFP_Lysa_w4JqGQDWaVkOp36bM4F3-1lEx1sG_XzNqtcn7DaFIhA5AiRuANrFDmxWMFZezK",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Semifinalist",
+   "image_inventory": "econ/status_icons/trophy_cs2_finalists"
+  }
+ },
+ {
+  "id": "collectible-5422",
+  "name": "Lọt vào vòng tứ kết giải PGL Singapore 2026",
+  "description": "Cúp kỷ niệm giải đấu này được trao cho đội tuyển vào vòng tứ kết tại giải Major CS2 PGL Singapore 2026.",
+  "def_index": "5422",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Phi thường",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fhv4kJfs9DFP_Lysa_w4JqGQDWaVkOp36bM4F3-1lEx1sG_XzNqtcn7DaFIhA5AiRuANrFDmxWMFZezK",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Quarterfinalist",
+   "image_inventory": "econ/status_icons/trophy_cs2_finalists"
+  }
+ },
+ {
   "id": "collectible-6001",
   "name": "Huy hiệu Dust II (Chính hãng)",
   "description": "Đây là bộ huy hiệu sưu tầm sê-ri 1. Bạn có thể khoe nó trên hồ sơ của mình.",

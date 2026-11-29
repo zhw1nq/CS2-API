@@ -48802,5 +48802,632 @@
    "name": "cologne2026_team_iem_graffiti",
    "image_inventory": "econ/stickers/cologne2026/iem_graffiti"
   }
+ },
+ {
+  "id": "graffiti-11946",
+  "name": "개봉 안 한 그래피티 | MOUZ | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11946",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/mouz_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_mouz_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/mouz_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11947",
+  "name": "개봉 안 한 그래피티 | Vitality | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11947",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/vita_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_vita_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/vita_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11948",
+  "name": "개봉 안 한 그래피티 | FURIA | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11948",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/furi_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_furi_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/furi_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11949",
+  "name": "개봉 안 한 그래피티 | Aurora | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11949",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/aura_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_aura_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/aura_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11950",
+  "name": "개봉 안 한 그래피티 | Team Spirit | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11950",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/spir_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_spir_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/spir_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11951",
+  "name": "개봉 안 한 그래피티 | BB Team | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11951",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/bbt_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_bbt_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/bbt_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11952",
+  "name": "개봉 안 한 그래피티 | Falcons | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11952",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/fal_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_fal_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/fal_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11953",
+  "name": "개봉 안 한 그래피티 | FUT | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11953",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/fut_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_fut_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/fut_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11954",
+  "name": "개봉 안 한 그래피티 | Legacy | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11954",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/lgcy_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_lgcy_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/lgcy_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11955",
+  "name": "개봉 안 한 그래피티 | Nemiga | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11955",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/nemi_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_nemi_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/nemi_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11956",
+  "name": "개봉 안 한 그래피티 | G2 esports | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11956",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/g2_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_g2_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/g2_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11957",
+  "name": "개봉 안 한 그래피티 | The One | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11957",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/one_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_one_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/one_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11958",
+  "name": "개봉 안 한 그래피티 | Natus Vincere | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11958",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/navi_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_navi_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/navi_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11959",
+  "name": "개봉 안 한 그래피티 | Astralis | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11959",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/astr_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_astr_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/astr_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11960",
+  "name": "개봉 안 한 그래피티 | Ninjas in Pyjamas | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11960",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/nip_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_nip_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/nip_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11961",
+  "name": "개봉 안 한 그래피티 | The MongolZ | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11961",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/mngz_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_mngz_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/mngz_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11962",
+  "name": "개봉 안 한 그래피티 | PVISION | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11962",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/pvis_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_pvis_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/pvis_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11963",
+  "name": "개봉 안 한 그래피티 | HEROIC | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11963",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/hero_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_hero_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/hero_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11964",
+  "name": "개봉 안 한 그래피티 | MIBR | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11964",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/mibr_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_mibr_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/mibr_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11965",
+  "name": "개봉 안 한 그래피티 | FaZe Clan | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11965",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/faze_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_faze_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/faze_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11966",
+  "name": "개봉 안 한 그래피티 | Team Liquid | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11966",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/liq_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_liq_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/liq_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11967",
+  "name": "개봉 안 한 그래피티 | Eternal Fire | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11967",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/eter_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_eter_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/eter_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11968",
+  "name": "개봉 안 한 그래피티 | 100 Thieves | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11968",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/thv_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_thv_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/thv_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11969",
+  "name": "개봉 안 한 그래피티 | 9z Team | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11969",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/nine_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_nine_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/nine_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11970",
+  "name": "개봉 안 한 그래피티 | M80 | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11970",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/m80_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_m80_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/m80_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11971",
+  "name": "개봉 안 한 그래피티 | DENDELE | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11971",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/dend_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_dend_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/dend_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11972",
+  "name": "개봉 안 한 그래피티 | Imperial Esports | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11972",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/imp_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_imp_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/imp_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11973",
+  "name": "개봉 안 한 그래피티 | Wildcard | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11973",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/wcrd_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_wcrd_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/wcrd_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11974",
+  "name": "개봉 안 한 그래피티 | GOSH | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11974",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/gosh_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_gosh_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/gosh_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11975",
+  "name": "개봉 안 한 그래피티 | FlyQuest | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11975",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/fq_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_fq_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/fq_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11976",
+  "name": "개봉 안 한 그래피티 | Chinggis Warriors | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11976",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/chin_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_chin_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/chin_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11977",
+  "name": "개봉 안 한 그래피티 | Lynn Vision | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11977",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/lynn_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_lynn_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/lynn_graffiti"
+  }
+ },
+ {
+  "id": "graffiti-11978",
+  "name": "개봉 안 한 그래피티 | PGL | 싱가포르 2026",
+  "description": "아직 개봉하지 않은 그래피티 패턴입니다. 이 그래피티 패턴을 개봉하면 게임에서 그래피티 패턴을 <b>50</b>번 남길 수 있습니다.",
+  "def_index": "11978",
+  "tint": null,
+  "rarity": {
+   "id": "rarity_rare",
+   "name": "고급",
+   "color": "#4b69ff"
+  },
+  "crates": [],
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/stickers/singapore2026/pgl_graffiti_png.png",
+  "original": {
+   "name": "singapore2026_team_pgl_graffiti",
+   "image_inventory": "econ/stickers/singapore2026/pgl_graffiti"
+  }
  }
 ]

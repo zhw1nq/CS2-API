@@ -11526,6 +11526,196 @@
   }
  },
  {
+  "id": "collectible-5410",
+  "name": "บัตรผ่านผู้เข้าชม Singapore 2026",
+  "description": "นี่เป็นบัตรผ่านผู้เข้าชมการแข่งขันชิงแชมป์เมเจอร์ CS2 PGL Singapore 2026 แบบปิดผนึก เมื่อเปิดผนึกบัตรผ่านนี้แล้ว คุณจะได้รับเหรียญ Singapore 2026 ซึ่งติดตามความคืบหน้าของคุณตลอดช่วงกิจกรรม, สิทธิในการเข้าถึงการท้าทาย Pick'Em Singapore 2026 เต็มรูปแบบ, แฟลร์แช็ต Steam.tv, เหรียญการท้าทาย พร้อมทั้งมีโอกาสใช้กราฟฟิตี้แบบไม่จำกัดภายในเกมตลอดระยะเวลาของกิจกรรม\\n\\nอัปเกรดเหรียญ Singapore 2026 ของคุณโดยทำการท้าทายเหรียญให้เสร็จสมบูรณ์ รับ 300 โทเค็น Singapore 2026 ได้ทุกครั้งที่อัปเกรดเหรียญของคุณ\\n\\nรายได้ 50% จากการขายบัตรผ่านนี้จะนำไปสนับสนุนผู้เล่นและองค์กรที่เข้าร่วม",
+  "def_index": "5410",
+  "rarity": {
+   "id": "rarity_common",
+   "name": "เกรดพื้นฐาน",
+   "color": "#b0c3d9"
+  },
+  "type": "Tournament Pass",
+  "genuine": false,
+  "market_hash_name": "Singapore 2026 Viewer Pass",
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yemie61F05Ijm7wu3E0u-jZ_u-iNL4OCrOvQ_ds-DD3SDj7t14LYwGijkkx4h4mTQyImsJHvFaAMpCsZ0Ru8OsUXsktbnN-y35FPAy9USi_1y8OE",
+  "original": {
+   "item_name": "#CSGO_TournamentPass_singapore2026",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_pass"
+  }
+ },
+ {
+  "id": "collectible-5411",
+  "name": "บัตรผ่านผู้เข้าชม Singapore 2026 + 900 โทเค็น",
+  "description": "นี่เป็นบัตรผ่านผู้เข้าชมการแข่งขันชิงแชมป์เมเจอร์ CS2 PGL Singapore 2026 แบบปิดผนึก เมื่อเปิดผนึกบัตรผ่านนี้แล้ว คุณจะได้รับเหรียญ Singapore 2026 ซึ่งติดตามความคืบหน้าของคุณตลอดช่วงกิจกรรม, สิทธิในการเข้าถึงการท้าทาย Pick'Em Singapore 2026 เต็มรูปแบบ, แฟลร์แช็ต Steam.tv, เหรียญการท้าทาย พร้อมทั้งมีโอกาสใช้กราฟฟิตี้แบบไม่จำกัดภายในเกมตลอดระยะเวลาของกิจกรรม\\n\\nคุณจะอัปเกรดเหรียญ Singapore 2026 ของคุณได้โดยทำการท้าทายเพื่อรับเหรียญให้เสร็จสมบูรณ์ รับ 300 โทเค็น Singapore 2026 ทุกครั้งที่อัปเกรดเหรียญของคุณ\\n\\nบัตรผ่านผู้เข้าชมนี้จะเปิดใช้งานเหรียญ Singapore 2026 ของคุณล่วงหน้า พร้อมรับ 900 โทเค็น Singapore 2026\\n\\nรายได้ 50% จากการขายบัตรผ่านนี้จะนำไปสนับสนุนผู้เล่นและองค์กรที่เข้าร่วม",
+  "def_index": "5411",
+  "rarity": {
+   "id": "rarity_common",
+   "name": "เกรดพื้นฐาน",
+   "color": "#b0c3d9"
+  },
+  "type": "Tournament Pass",
+  "genuine": false,
+  "market_hash_name": "Singapore 2026 Viewer Pass + 900 Tokens",
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yemie61F05Ijm7wu3E0u-jZ_u-iNL4OCrOvQ_ds-DD3SD_v53s-onFyviwklytjzVzIn9JX6ebgIiA5EhFuYK5xexxIWxMujqtAHbiNpMxDK-0H2pmD9wYQ",
+  "original": {
+   "item_name": "#CSGO_TournamentPass_singapore2026_pack",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_pass_pack"
+  }
+ },
+ {
+  "id": "collectible-5412",
+  "name": "เหรียญ Singapore 2026",
+  "description": "นี่เป็นของที่ระลึกการแข่งขันชิงแชมป์เมเจอร์ CS2 PGL Singapore 2026 เหรียญจะติดตามความคืบหน้าของคุณตลอดช่วงกิจกรรม มอบสิทธิ์การเข้าถึงการท้าทาย Pick'Em Singapore 2026 ทั้งหมด, แฟลร์แช็ต Steam.tv, เหรียญการท้าทาย และมีโอกาสใช้กราฟฟิตี้แบบไม่จำกัดภายในเกมตลอดระยะเวลาของกิจกรรม\\n\\nคุณสามารถอัปเกรดเหรียญ Singapore 2026 ของคุณได้โดยการสำเร็จการท้าทาย รับ 300 โทเค็น Singapore 2026 ได้ทุกครั้งที่คุณอัปเกรดเหรียญของคุณ",
+  "def_index": "5412",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yemie61F05Ijm7wu3E0u-jZ_u-iNL4OCrOvQ_ds-QAW6e_uxkv-9zSmfhzU1w5myByNeqIHiVawUpX5N3TeICsRnul9bkP-2ztgGK2I9Hmyn5kGoXuRFtCOSd",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_bronze"
+  }
+ },
+ {
+  "id": "collectible-5413",
+  "name": "เหรียญเงิน Singapore 2026",
+  "description": "นี่เป็นของที่ระลึกการแข่งขันชิงแชมป์เมเจอร์ CS2 PGL Singapore 2026 เหรียญจะติดตามความคืบหน้าของคุณตลอดช่วงกิจกรรม มอบสิทธิ์การเข้าถึงการท้าทาย Pick'Em Singapore 2026 ทั้งหมด, แฟลร์แช็ต Steam.tv, เหรียญการท้าทาย และมีโอกาสใช้กราฟฟิตี้แบบไม่จำกัดภายในเกมตลอดระยะเวลาของกิจกรรม\\n\\nคุณสามารถอัปเกรดเหรียญ Singapore 2026 ของคุณได้โดยการสำเร็จการท้าทาย รับ 300 โทเค็น Singapore 2026 ได้ทุกครั้งที่คุณอัปเกรดเหรียญของคุณ",
+  "def_index": "5413",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/tournaments/singapore2026/singapore2026_coin_silver_png.png",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026_Silver",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_silver"
+  }
+ },
+ {
+  "id": "collectible-5414",
+  "name": "เหรียญทอง Singapore 2026",
+  "description": "นี่เป็นของที่ระลึกการแข่งขันชิงแชมป์เมเจอร์ CS2 PGL Singapore 2026 เหรียญจะติดตามความคืบหน้าของคุณตลอดช่วงกิจกรรม มอบสิทธิ์การเข้าถึงการท้าทาย Pick'Em Singapore 2026 ทั้งหมด, แฟลร์แช็ต Steam.tv, เหรียญการท้าทาย และมีโอกาสใช้กราฟฟิตี้แบบไม่จำกัดภายในเกมตลอดระยะเวลาของกิจกรรม\\n\\nคุณสามารถอัปเกรดเหรียญ Singapore 2026 ของคุณได้โดยการสำเร็จการท้าทาย รับ 300 โทเค็น Singapore 2026 ได้ทุกครั้งที่คุณอัปเกรดเหรียญของคุณ",
+  "def_index": "5414",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/tournaments/singapore2026/singapore2026_coin_gold_png.png",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026_Gold",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_gold"
+  }
+ },
+ {
+  "id": "collectible-5415",
+  "name": "เหรียญเพชร Singapore 2026",
+  "description": "นี่เป็นของที่ระลึกการแข่งขันชิงแชมป์เมเจอร์ CS2 PGL Singapore 2026 เหรียญจะติดตามความคืบหน้าของคุณตลอดช่วงกิจกรรม มอบสิทธิ์การเข้าถึงการท้าทาย Pick'Em Singapore 2026 ทั้งหมด, แฟลร์แช็ต Steam.tv, เหรียญการท้าทาย และมีโอกาสใช้กราฟฟิตี้แบบไม่จำกัดภายในเกมตลอดระยะเวลาของกิจกรรม\\n\\nคุณสามารถอัปเกรดเหรียญ Singapore 2026 ของคุณได้โดยการสำเร็จการท้าทาย รับ 300 โทเค็น Singapore 2026 ได้ทุกครั้งที่คุณอัปเกรดเหรียญของคุณ",
+  "def_index": "5415",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/tournaments/singapore2026/singapore2026_coin_crystal_png.png",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026_Crystal",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_crystal"
+  }
+ },
+ {
+  "id": "collectible-5419",
+  "name": "แชมป์ที่ PGL Singapore 2026",
+  "description": "ถ้วยรางวัลการแข่งขันชิงแชมป์นี้ได้ถูกมอบให้เป็นรางวัลแก่แชมป์ที่การแข่งขันชิงแชมป์เมเจอร์ CS2 PGL Singapore 2026",
+  "def_index": "5419",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fh75n5vw9C1V_Lyobv0_IabEDDfDlLgis7Q7TXuylE1-tTvSmduodHjGOwElAsEiQu9crFDmxSMnd7Jc",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Champion",
+   "image_inventory": "econ/status_icons/trophy_cs2_champions"
+  }
+ },
+ {
+  "id": "collectible-5420",
+  "name": "ผู้เข้ารอบชิงชนะเลิศที่ PGL Singapore 2026",
+  "description": "ถ้วยรางวัลการแข่งขันชิงแชมป์นี้ได้ถูกมอบให้เป็นรางวัลแก่ผู้เข้ารอบชิงชนะเลิศที่การแข่งขันชิงแชมป์เมเจอร์ CS2 PGL Singapore 2026",
+  "def_index": "5420",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fhv4kJfs9DFP_Lysa_w4JqGQDWaVkOp36bM4F3-1lEx1sG_XzNqtcn7DaFIhA5AiRuANrFDmxWMFZezK",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Finalist",
+   "image_inventory": "econ/status_icons/trophy_cs2_finalists"
+  }
+ },
+ {
+  "id": "collectible-5421",
+  "name": "ผู้เข้ารอบรองชนะเลิศที่ PGL Singapore 2026",
+  "description": "ถ้วยรางวัลการแข่งขันชิงแชมป์นี้ได้ถูกมอบให้เป็นรางวัลแก่ผู้เข้ารอบรองชนะเลิศที่การแข่งขันชิงแชมป์เมเจอร์ CS2 PGL Singapore 2026",
+  "def_index": "5421",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fhv4kJfs9DFP_Lysa_w4JqGQDWaVkOp36bM4F3-1lEx1sG_XzNqtcn7DaFIhA5AiRuANrFDmxWMFZezK",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Semifinalist",
+   "image_inventory": "econ/status_icons/trophy_cs2_finalists"
+  }
+ },
+ {
+  "id": "collectible-5422",
+  "name": "ผู้เข้ารอบก่อนรองชนะเลิศที่ PGL Singapore 2026",
+  "description": "ถ้วยรางวัลการแข่งขันชิงแชมป์นี้ได้ถูกมอบให้เป็นรางวัลแก่ผู้เข้ารอบก่อนรองชนะเลิศที่การแข่งขันชิงแชมป์เมเจอร์ CS2 PGL Singapore 2026",
+  "def_index": "5422",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinary",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fhv4kJfs9DFP_Lysa_w4JqGQDWaVkOp36bM4F3-1lEx1sG_XzNqtcn7DaFIhA5AiRuANrFDmxWMFZezK",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Quarterfinalist",
+   "image_inventory": "econ/status_icons/trophy_cs2_finalists"
+  }
+ },
+ {
   "id": "collectible-6001",
   "name": "เข็มกลัด Dust II (Genuine)",
   "description": "นี่คือเข็มกลัดสะสมชุดที่ 1 เข็มกลัดนี้สามารถนำไปแสดงบนโปรไฟล์ของคุณได้",

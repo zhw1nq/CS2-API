@@ -11526,6 +11526,196 @@
   }
  },
  {
+  "id": "collectible-5410",
+  "name": "Passe de Espectador do Singapura 2026",
+  "description": "Este é um passe de espectador lacrado do Campeonato Mundial de CS2 Singapura 2026 da PGL. Uma vez aberto, você receberá uma moeda do Singapura 2026, que acompanha o seu progresso durante o evento e concede acesso irrestrito ao Bolão, ícones de torcedor na Steam.tv, desafios exclusivos e grafites das equipes ilimitados durante o evento.\\n\\nAprimore a moeda ao cumprir desafios. Receba 300 fichas do Singapura 2026 sempre que a moeda for aprimorada.\\n\\n50% da receita obtida com a venda desse passe será destinada aos jogadores e organizações participantes.",
+  "def_index": "5410",
+  "rarity": {
+   "id": "rarity_common",
+   "name": "Nível Básico",
+   "color": "#b0c3d9"
+  },
+  "type": "Tournament Pass",
+  "genuine": false,
+  "market_hash_name": "Singapore 2026 Viewer Pass",
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yemie61F05Ijm7wu3E0u-jZ_u-iNL4OCrOvQ_ds-DD3SDj7t14LYwGijkkx4h4mTQyImsJHvFaAMpCsZ0Ru8OsUXsktbnN-y35FPAy9USi_1y8OE",
+  "original": {
+   "item_name": "#CSGO_TournamentPass_singapore2026",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_pass"
+  }
+ },
+ {
+  "id": "collectible-5411",
+  "name": "Passe de Espectador do Singapura 2026 + 900 Fichas",
+  "description": "Este é um passe de espectador lacrado do Campeonato Mundial de CS2 Singapura 2026 da PGL. Uma vez aberto, você receberá uma moeda do Singapura 2026, que acompanha o seu progresso durante o evento e concede acesso irrestrito ao Bolão, ícones de torcedor na Steam.tv, desafios exclusivos e grafites das equipes ilimitados durante o evento.\\n\\nAprimore a moeda ao cumprir desafios. Receba 300 fichas do Singapura 2026 sempre que a moeda for aprimorada.\\n\\nEste passe ativa a sua moeda com 900 fichas.\\n\\n50% da receita obtida com a venda desse passe será destinada aos jogadores e organizações participantes.",
+  "def_index": "5411",
+  "rarity": {
+   "id": "rarity_common",
+   "name": "Nível Básico",
+   "color": "#b0c3d9"
+  },
+  "type": "Tournament Pass",
+  "genuine": false,
+  "market_hash_name": "Singapore 2026 Viewer Pass + 900 Tokens",
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yemie61F05Ijm7wu3E0u-jZ_u-iNL4OCrOvQ_ds-DD3SD_v53s-onFyviwklytjzVzIn9JX6ebgIiA5EhFuYK5xexxIWxMujqtAHbiNpMxDK-0H2pmD9wYQ",
+  "original": {
+   "item_name": "#CSGO_TournamentPass_singapore2026_pack",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_pass_pack"
+  }
+ },
+ {
+  "id": "collectible-5412",
+  "name": "Moeda do Singapura 2026",
+  "description": "Esta é uma moeda comemorativa do Campeonato Mundial de CS2 Singapura 2026 da PGL, que acompanha o seu progresso durante o evento e concede acesso irrestrito ao Bolão, ícones de torcedor na Steam.tv, desafios exclusivos e grafites das equipes ilimitados durante o evento.\\n\\nAprimore a moeda ao cumprir desafios. Receba 300 fichas do Singapura 2026 sempre que a moeda for aprimorada.",
+  "def_index": "5412",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinário",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJG5zlm-UfvRzd6yemie61F05Ijm7wu3E0u-jZ_u-iNL4OCrOvQ_ds-QAW6e_uxkv-9zSmfhzU1w5myByNeqIHiVawUpX5N3TeICsRnul9bkP-2ztgGK2I9Hmyn5kGoXuRFtCOSd",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_bronze"
+  }
+ },
+ {
+  "id": "collectible-5413",
+  "name": "Moeda de Prata do Singapura 2026",
+  "description": "Esta é uma moeda comemorativa do Campeonato Mundial de CS2 Singapura 2026 da PGL, que acompanha o seu progresso durante o evento e concede acesso irrestrito ao Bolão, ícones de torcedor na Steam.tv, desafios exclusivos e grafites das equipes ilimitados durante o evento.\\n\\nAprimore a moeda ao cumprir desafios. Receba 300 fichas do Singapura 2026 sempre que a moeda for aprimorada.",
+  "def_index": "5413",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinário",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/tournaments/singapore2026/singapore2026_coin_silver_png.png",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026_Silver",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_silver"
+  }
+ },
+ {
+  "id": "collectible-5414",
+  "name": "Moeda de Ouro do Singapura 2026",
+  "description": "Esta é uma moeda comemorativa do Campeonato Mundial de CS2 Singapura 2026 da PGL, que acompanha o seu progresso durante o evento e concede acesso irrestrito ao Bolão, ícones de torcedor na Steam.tv, desafios exclusivos e grafites das equipes ilimitados durante o evento.\\n\\nAprimore a moeda ao cumprir desafios. Receba 300 fichas do Singapura 2026 sempre que a moeda for aprimorada.",
+  "def_index": "5414",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinário",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/tournaments/singapore2026/singapore2026_coin_gold_png.png",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026_Gold",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_gold"
+  }
+ },
+ {
+  "id": "collectible-5415",
+  "name": "Moeda de Diamante do Singapura 2026",
+  "description": "Esta é uma moeda comemorativa do Campeonato Mundial de CS2 Singapura 2026 da PGL, que acompanha o seu progresso durante o evento e concede acesso irrestrito ao Bolão, ícones de torcedor na Steam.tv, desafios exclusivos e grafites das equipes ilimitados durante o evento.\\n\\nAprimore a moeda ao cumprir desafios. Receba 300 fichas do Singapura 2026 sempre que a moeda for aprimorada.",
+  "def_index": "5415",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinário",
+   "color": "#eb4b4b"
+  },
+  "type": "Pick'Em Coin",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/tournaments/singapore2026/singapore2026_coin_crystal_png.png",
+  "original": {
+   "item_name": "#CSGO_TournamentJournal_singapore2026_Crystal",
+   "image_inventory": "econ/tournaments/singapore2026/singapore2026_coin_crystal"
+  }
+ },
+ {
+  "id": "collectible-5419",
+  "name": "Campeão do Singapura 2026 da PGL",
+  "description": "Este troféu foi entregue aos campeões do Campeonato Mundial de CS2 Singapura 2026 da PGL.",
+  "def_index": "5419",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinário",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fh75n5vw9C1V_Lyobv0_IabEDDfDlLgis7Q7TXuylE1-tTvSmduodHjGOwElAsEiQu9crFDmxSMnd7Jc",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Champion",
+   "image_inventory": "econ/status_icons/trophy_cs2_champions"
+  }
+ },
+ {
+  "id": "collectible-5420",
+  "name": "Finalista do Singapura 2026 da PGL",
+  "description": "Este troféu foi entregue aos finalistas do Campeonato Mundial de CS2 Singapura 2026 da PGL.",
+  "def_index": "5420",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinário",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fhv4kJfs9DFP_Lysa_w4JqGQDWaVkOp36bM4F3-1lEx1sG_XzNqtcn7DaFIhA5AiRuANrFDmxWMFZezK",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Finalist",
+   "image_inventory": "econ/status_icons/trophy_cs2_finalists"
+  }
+ },
+ {
+  "id": "collectible-5421",
+  "name": "Semifinalista do Singapura 2026 da PGL",
+  "description": "Este troféu foi entregue aos semifinalistas do Campeonato Mundial de CS2 Singapura 2026 da PGL.",
+  "def_index": "5421",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinário",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fhv4kJfs9DFP_Lysa_w4JqGQDWaVkOp36bM4F3-1lEx1sG_XzNqtcn7DaFIhA5AiRuANrFDmxWMFZezK",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Semifinalist",
+   "image_inventory": "econ/status_icons/trophy_cs2_finalists"
+  }
+ },
+ {
+  "id": "collectible-5422",
+  "name": "Jogador das QF do Singapura 2026 da PGL",
+  "description": "Este troféu foi entregue aos participantes das quartas de final do Campeonato Mundial de CS2 Singapura 2026 da PGL.",
+  "def_index": "5422",
+  "rarity": {
+   "id": "rarity_ancient",
+   "name": "Extraordinário",
+   "color": "#eb4b4b"
+  },
+  "type": "Tournament Finalist Trophy",
+  "genuine": false,
+  "market_hash_name": null,
+  "image": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai2l-lQ8ndwMWvJjSD91ll_J7L6Uq1fhv4kJfs9DFP_Lysa_w4JqGQDWaVkOp36bM4F3-1lEx1sG_XzNqtcn7DaFIhA5AiRuANrFDmxWMFZezK",
+  "original": {
+   "item_name": "#CSGO_CollectibleCoin_singapore2026_Quarterfinalist",
+   "image_inventory": "econ/status_icons/trophy_cs2_finalists"
+  }
+ },
+ {
   "id": "collectible-6001",
   "name": "Broche | Dust II Genuíno",
   "description": "Este é um broche colecionável da Série 1 que pode ser usado para decorar o seu perfil.",
