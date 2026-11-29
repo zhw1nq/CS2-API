@@ -78,9 +78,25 @@ jobs:
       - name: Force clean untracked
         run: git clean -fd
 
-      # Commit all changes
+      # Tăng buffer để push lượng lớn JSON không bị timeout
+      - name: Configure git for large push
+        run: |
+          git config http.postBuffer 524288000
+          git config http.lowSpeedLimit 1000
+          git config http.lowSpeedTime 300
+
+      # Commit & push thủ công (thay git-auto-commit vì nó dễ timeout với repo lớn)
       - name: Commit & push changes
-        uses: stefanzweifel/git-auto-commit-action@v7
-        with:
-          commit_message: "[bot::update-group] manifest ${{ steps.manifestIdUpdate.outputs.content }}"
-          file_pattern: "public/api imagesShaUpdate.txt imagesShaGroup.txt manifestIdUpdate.txt manifestIdGroup.txt"
+        run: |
+          git add public/api imagesShaUpdate.txt imagesShaGroup.txt manifestIdUpdate.txt manifestIdGroup.txt || true
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "[bot::update-group] manifest ${{ steps.manifestIdUpdate.outputs.content }}"
+            for i in 1 2 3; do
+              echo "Push attempt $i..."
+              git push && break || sleep 10
+            done
+          fi
