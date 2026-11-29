@@ -1,6 +1,8 @@
 name: Update and Group JSON API
 
 on:
+  schedule:
+    - cron: '0 2 * * 0'    # Mỗi Chủ nhật 02:00 UTC (= 09:00 ICT)
   repository_dispatch:
     types: [game-images-updated]
   workflow_dispatch:
@@ -11,9 +13,9 @@ on:
         default: false
         type: boolean
       languages:
-        description: "Comma-separated folder codes (e.g. en,ru,uk) or 'all'. Empty = use vars.LANGUAGES."
+        description: "Comma-separated folder codes (e.g. en,ru,uk) or 'all'."
         required: false
-        default: ""
+        default: "all"
         type: string
 
 concurrency:
@@ -31,7 +33,7 @@ jobs:
     timeout-minutes: 30
 
     env:
-      LANGUAGES: ${{ github.event.inputs.languages || vars.LANGUAGES }}
+      LANGUAGES: ${{ github.event.inputs.languages || 'all' }}
       FORCE_FLAG: ${{ github.event.inputs.force == 'true' && '--force' || '' }}
 
     steps:
@@ -72,11 +74,13 @@ jobs:
           git status --short | head -n 20
           echo "Total changed files: $(git status --short | wc -l)"
 
+      # Clean untracked files trước khi commit
+      - name: Force clean untracked
+        run: git clean -fd
+
       # Commit all changes
       - name: Commit & push changes
         uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: "[bot::update-group] manifest ${{ steps.manifestIdUpdate.outputs.content }}"
-          # SỬA CHO ĐÚNG: liệt kê thư mục/file mà update.js và group.js ghi ra
-          # (cách nhau bằng dấu cách). Không dùng "." để tránh add node_modules.
-          file_pattern: "data manifestIdUpdate.txt manifestIdGroup.txt"
+          file_pattern: "public/api imagesShaUpdate.txt imagesShaGroup.txt manifestIdUpdate.txt manifestIdGroup.txt"
