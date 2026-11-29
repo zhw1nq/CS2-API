@@ -46,6 +46,12 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      # Clean lockfile changes / stray untracked files before generating data
+      - name: Force clean workspace
+        run: |
+          git checkout -- package-lock.json || true
+          git clean -fd -e node_modules
+
       # Update step
       - name: Update data
         id: update-data
@@ -57,26 +63,22 @@ jobs:
         with:
           path: ./manifestIdUpdate.txt
 
-      # Group step
-      - name: Group data
-        id: group-data
-        run: node group.js $FORCE_FLAG ${LANGUAGES:+--languages "$LANGUAGES"}
-
-      - name: Read manifestIdGroup.txt
-        id: manifestIdGroup
-        uses: juliangruber/read-file-action@v1
-        with:
-          path: ./manifestIdGroup.txt
+      # Remove all.json (and any oversized >95 MiB file) so GitHub never rejects push (GH001)
+      - name: Skip all.json and oversized files
+        run: |
+          git rm --cached --ignore-unmatch public/api/*/all.json || true
+          rm -f public/api/*/all.json
+          find public/api -type f -size +95M -print0 | while IFS= read -r -d '' file; do
+            echo "⚠️ Skipping oversized file (>95 MiB): $file"
+            git rm --cached --ignore-unmatch "$file" || true
+            rm -f "$file"
+          done
 
       # Debug nhanh: xem có bao nhiêu file thay đổi và node_modules có bị tính vào không
       - name: Show git status summary
         run: |
           git status --short | head -n 20
           echo "Total changed files: $(git status --short | wc -l)"
-
-      # Clean untracked files trước khi commit
-      - name: Force clean untracked
-        run: git clean -fd
 
       # Tăng buffer để push lượng lớn JSON không bị timeout
       - name: Configure git for large push
@@ -88,15 +90,24 @@ jobs:
       # Commit & push thủ công (thay git-auto-commit vì nó dễ timeout với repo lớn)
       - name: Commit & push changes
         run: |
-          git add public/api imagesShaUpdate.txt imagesShaGroup.txt manifestIdUpdate.txt manifestIdGroup.txt || true
+          git add public/api imagesShaUpdate.txt manifestIdUpdate.txt
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "[bot::update-group] manifest ${{ steps.manifestIdUpdate.outputs.content }}"
+            git commit -m "[bot::update] manifest ${{ steps.manifestIdUpdate.outputs.content }}"
+            pushed=false
             for i in 1 2 3; do
               echo "Push attempt $i..."
-              git push && break || sleep 10
+              if git push; then
+                pushed=true
+                break
+              fi
+              sleep 10
             done
+            if [ "$pushed" != "true" ]; then
+              echo "❌ git push failed after 3 attempts."
+              exit 1
+            fi
           fi
